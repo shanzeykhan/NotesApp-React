@@ -11,8 +11,7 @@ const Todolist = () => {
   ]);
   const [inputState, setInputState] = useState("");
   const [isCompleted, setisCompleted] = useState(false);
-  const [activeButton, setactiveButton] = useState("all")
-
+  const [activeButton, setactiveButton] = useState("all");
 
   console.log({ notes });
 
@@ -56,9 +55,10 @@ const Todolist = () => {
         // const completedTask = [...notes, {completed: true}];
         // setnotes(newNotes);
         // return setInputState("");
-       return state.map((item, i) =>
-        i === action.index ? { ...item, completed: !item.completed } : item
-      );
+
+        return state.map((item, i) =>
+          i === action.index ? { ...item, completed: !item.completed } : item
+        );
 
       // case "deleteNotes":
       //    const deleteNotes = (i) => {
@@ -78,9 +78,8 @@ const Todolist = () => {
           <h1 className="text-6xl font-semibold mb-10">My React To-Do List</h1>
           <div className="flex gap-4 mb-10 pb-8 border-b-2 border-b-[#cdd2d6]">
             <button
-            style={setactiveButton=={}}
+              style={{}}
               onClick={() => dispatch({ type: "all" })}
-              
               className="text-2xl bg-[#3177d6] text-white px-12 py-2 rounded-xl"
             >
               All
@@ -133,7 +132,7 @@ const Todolist = () => {
               onChange={() => {}}
               type="text"
               value={item.name}
-              className="w-9/12 px-5 text-3xl text-black"
+              className="w-9/12 mb-4 px-5 text-2xl text-black"
             />
             <button
               onClick={(e) => {
