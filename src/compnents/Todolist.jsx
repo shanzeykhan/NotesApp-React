@@ -86,6 +86,7 @@ const Todolist = () => {
             </button>
             <button
               onClick={() => dispatch({ type: "active" })}
+              
               className="text-2xl bg-white text-black border-[#cdd2d688] border-2 px-12 py-2 rounded-xl"
             >
               Active
